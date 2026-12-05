@@ -1,0 +1,11 @@
+Anby Demara|Liebres Astutas|Electrico|Aturdir|A
+Nicole Demara|Liebres Astutas|Eter|Soporte|A
+Billy Kid|Liebres Astutas|Fisico|Ataque|A
+Nekomimiya Mana|Liebres Astutas|Fisico|Ataque|A
+Ellen Joe|Victoria Housekeeping|Hielo|Ataque|S
+Von Lycaon|Victoria Housekeeping|Hielo|Aturdir|S
+Koleda Belobog|Industrias Pesadas Belobog|Fuego|Aturdir|S
+Grace Howard|Industrias Pesadas Belobog|Electrico|Anomalia|A
+Hoshimi Miyabi|Seccion 6|Hielo|Anomalia|S
+Zhu Yuan|Seguridad Publica|Eter|Ataque|S
+Yel|Bride|Hielo|Ruptura|S
